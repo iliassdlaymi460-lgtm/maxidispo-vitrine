@@ -4,35 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mentions légales · MaxiDispo</title>
+<meta name="theme-color" content="#071633">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
-<style>
-  :root { --paper: #F2F6FB; --surface: #FFFFFF; --ink: #0B1F3A; --ink-2: #4A5B73; --line: #D3DEEB; --brand: #0050C8; --accent: #0A9AEC; --night: #0B1A3A; --night-ink: #EEF3FF; --night-ink-2: #B6C6EA;
-    --body: "Atkinson Hyperlegible Next", "Segoe UI", system-ui, -apple-system, sans-serif; --display: "Archivo", "Arial Narrow", "Segoe UI", system-ui, sans-serif; }
-  * { box-sizing: border-box; }
-  body { margin: 0; font-family: var(--body); font-size: 17px; line-height: 1.6; color: var(--ink); background: var(--paper); }
-  a { color: var(--brand); }
-  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
-  .wrap { width: min(820px, 100% - 40px); margin-inline: auto; }
-  header { background: var(--night); }
-  header .wrap { padding: 18px 0; }
-  header img { display: block; height: 44px; width: auto; }
-  main { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 32px; margin-top: 32px; }
-  h1, h2 { font-family: var(--display); line-height: 1.2; }
-  h1 { font-size: 34px; margin: 0 0 8px; }
-  h2 { font-size: 22px; margin: 32px 0 8px; }
-  p, ul { margin: 0 0 8px; }
-  ul { padding-left: 20px; }
-  .back { display: inline-block; margin-top: 20px; }
-  footer { margin-top: 48px; background: var(--night); color: var(--night-ink-2); font-size: 15px; padding: 28px 0; }
-  footer a { color: var(--night-ink); }
-  @media (max-width: 480px) { main { padding: 22px; } }
-</style>
+<link rel="preload" href="fonts/atkinson-hyperlegible-next-fr.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><div class="wrap"><a href="index.html"><img src="logo-header-on-dark.png" width="238" height="88" alt="MaxiDispo, retour à l’accueil"></a></div></header>
-<div class="wrap">
-<main>
-  <h1>Mentions légales</h1>
+<header class="top">
+  <div class="wrap bar">
+    <a href="index.html"><img src="logo-header-on-dark.png" width="238" height="88" alt="MaxiDispo, retour à l’accueil"></a>
+  </div>
+</header>
+<main class="narrow">
+<article class="legal">
+  <h1><span class="fade">Mentions légales</span></h1>
   <p>Mise à jour le 23 novembre 2026.</p>
 
   <h2>Éditeur du site</h2>
@@ -64,8 +49,8 @@
   <p>Ce site de présentation ne collecte aucune donnée personnelle, n’utilise aucun cookie et ne contient aucun outil de mesure d’audience. Si vous nous écrivez par e-mail, votre message sert uniquement à vous répondre.</p>
 
   <a class="back" href="index.html">← Retour à l’accueil</a>
+</article>
 </main>
-</div>
 <footer><div class="wrap">© 2026 MaxiDispo SAS · RCS Paris 132 990 961</div></footer>
 </body>
 </html>
